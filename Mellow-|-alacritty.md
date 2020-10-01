@@ -41,7 +41,7 @@ schemes:
             red:        '#AF0032'
             green:      '#577E2A'
             yellow:     '#BF9169'
-            blue:       '#805B7D'
+            blue:       '#896186'
             magenta:    '#66292F'
             cyan:       '#BF472C'
             white:      '#D3C1A6'

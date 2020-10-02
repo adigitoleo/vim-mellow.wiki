@@ -16,7 +16,7 @@ bspc config focused_border_color '#FF7477'  # focused, on focused monitor
 
 `~/.config/polybar/config` color section
 
-```
+```dosini
 [colors]
 background = #66292F
 background-alt = #8A4B53

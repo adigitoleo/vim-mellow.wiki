@@ -10,4 +10,4 @@ warn = #D47D49
 alert = #FF7477
 ```
 
-Colors can be accessed via ${colors.<color>} e.g. ${colors.alert}
+Colors can be accessed via `${colors.<color>}` e.g. `${colors.alert}`

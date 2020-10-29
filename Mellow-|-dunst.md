@@ -1,4 +1,4 @@
-Some experimental mellow colors for `dunst` (desktop notifications), designed to work with both light and dark mellow variants:
+Some experimental mellow colors for [dunst](https://dunst-project.org/) (desktop notifications), designed to work with both light and dark mellow variants:
 
 ```cfg
 [global]

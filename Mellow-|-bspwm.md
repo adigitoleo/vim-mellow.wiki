@@ -1,4 +1,4 @@
-### `bspwm` is a stadalone window manager for X sessions
+[bspwm](https://github.com/baskerville/bspwm) is a stadalone window manager for X sessions
 
 `grep color ~/.config/bspwm/bspwmrc`
 

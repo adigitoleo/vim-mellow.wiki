@@ -7,7 +7,7 @@ background-alt = #8A4B53
 foreground = #F5BB89
 foreground-alt = #A67458
 warn = #D47D49
-alert = #FF7477
+alert = #AF0032
 ```
 
 Colors can be accessed via `${colors.<color>}` e.g. `${colors.alert}`

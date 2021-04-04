@@ -10,21 +10,21 @@ For Windows, I suggest to
 - set the following color options in your powershell profile ([read this](https://thetechhacker.com/2020/03/20/create-a-powershell-profile-on-windows-10/) for more info):
     ```
    Set-PSReadlineOption -Colors @{
-       "Command"="`e[35m";
+       "Command"="`e[37m";
        "Comment"="`e[93m";
-       "ContinuationPrompt"="`e[30m";
-       "Default"="`e[30m";
+       "ContinuationPrompt"="`e[37m";
+       "Default"="`e[37m";
        "Emphasis"="`e[36m";
        "Error"="`e[91m";
        "Keyword"="`e[31m";
-       "Member"="`e[35m";
-       "Number"="`e[90m";
+       "Member"="`e[37m";
+       "Number"="`e[37m";
        "Operator"="`e[31m";
-       "Parameter"="`e[95m";
+       "Parameter"="`e[37m";
        "InlinePrediction"="`e[94m";
        "Selection"="`e[30;47m";
        "String"="`e[34m";
-       "Type"="`e[35m";
+       "Type"="`e[37m";
        "Variable"="`e[95m";
    }
     ```

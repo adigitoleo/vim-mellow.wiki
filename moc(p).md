@@ -1,4 +1,4 @@
-[moc](https://moc.daper.net/) is a nice and simple TUI music player with a server mode for running in the background. I put together a theme that I use with both light and dark mellow terminal colors (it's very red!):
+[moc](https://moc.daper.net/) is a nice and simple TUI music player with a server mode for running in the background. I put together a theme for the client (mocp) that I use with both light and dark mellow terminal colors (it's very red!):
 
 ```
 background = default default

@@ -1,0 +1,39 @@
+[moc](https://moc.daper.net/) is a nice and simple TUI music player with a server mode for running in the background. I put together a theme that I use with both light and dark mellow terminal colors (it's very red!):
+
+```
+background = default default
+frame = red default
+window_title = red default bold
+directory = blue default bold
+selected_directory = blue default reverse,bold
+playlist = default default
+selected_playlist = default default
+file = default default
+selected_file = white black reverse
+marked_file = red default bold
+marked_selected_file = red default reverse
+info = red default
+marked_info = red default bold
+selected_info = red default reverse
+marked_selected_info = red default bold,reverse
+status = red default bold
+title = default default bold
+state = red default bold
+current_time = red default bold
+time_left = red default
+total_time = red default
+time_total_frames = red default
+sound_parameters = red default bold
+legend = red default
+disabled = default default
+enabled = red default bold
+empty_mixer_bar = red default bold
+filled_mixer_bar = red default reverse,bold
+empty_time_bar = default default
+filled_time_bar = default red
+entry = default default
+entry_title = red default bold
+error = red default bold
+message = default default
+plist_time = red default bold
+```

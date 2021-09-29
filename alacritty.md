@@ -2,6 +2,8 @@ You can set the colorscheme for alacritty using a yaml file, see also https://gi
 
 The following snippet will set up both `light` and `dark` themes. Change the last line to set the active theme.
 
+*Note that in the light theme, foreground color 11 (light yellow) is not very readable on the color 0 background. I've taken to setting light yellow and yellow both to '#A67458' for now, until I get a chance to revisit the theme. That will of course affect the light yellow color in the vim theme if you set `g:mellow_cterm_ansi` to true (not recommended, I might remove that option in the future).*
+
 ```yaml
 schemes:
     mellow_light: &light

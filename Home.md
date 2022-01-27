@@ -1,6 +1,4 @@
-The vim theme is documented in the [README](https://github.com/adigitoleo/vim-mellow/blob/master/README.md). Themes and snippets for other apps will be added to this wiki. Use the 'Pages' sidebar for navigation.
-
-A complementary [status bar](https://github.com/adigitoleo/vim-mellow-statusline) is available.
+The vim theme is documented in the [README](https://github.com/adigitoleo/vim-mellow/blob/master/README.md). Themes and snippets for other apps will be added to this wiki. Use the 'Pages' sidebar for navigation. A complementary [status bar](https://github.com/adigitoleo/vim-mellow-statusline) is also available.
 
 ### Light theme
 

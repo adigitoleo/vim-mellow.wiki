@@ -2,15 +2,15 @@ The vim theme is documented in the [README](https://github.com/adigitoleo/vim-me
 
 ### Light theme
 
-![light-palette](https://github.com/adigitoleo/vim-mellow/tree/master/img/palette_light.png)
+![light-palette](https://github.com/adigitoleo/vim-mellow/blob/master/img/palette_light.png)
 
-![light-example](https://github.com/adigitoleo/vim-mellow/tree/master/img/mellow_light.png)
+![light-example](https://github.com/adigitoleo/vim-mellow/blob/master/img/mellow_light.png)
 
 ### Dark theme
 
-![dark-palette](https://github.com/adigitoleo/vim-mellow/tree/master/img/palette_dark.png)
+![dark-palette](https://github.com/adigitoleo/vim-mellow/blob/master/img/palette_dark.png)
 
-![dark-example](https://github.com/adigitoleo/vim-mellow/tree/master/img/mellow_dark.png)
+![dark-example](https://github.com/adigitoleo/vim-mellow/blob/master/img/mellow_dark.png)
 
 A complementary [status bar](https://github.com/adigitoleo/vim-mellow-statusline) is available.
 

@@ -8,10 +8,6 @@ _The other themes here should be considered experimental/incomplete. You should 
 
 ![light-palette](https://github.com/adigitoleo/vim-mellow/blob/master/img/palette_light.png)
 
-![light-example](https://github.com/adigitoleo/vim-mellow/blob/master/img/mellow_light.png)
-
 ### Dark theme
 
 ![dark-palette](https://github.com/adigitoleo/vim-mellow/blob/master/img/palette_dark.png)
-
-![dark-example](https://github.com/adigitoleo/vim-mellow/blob/master/img/mellow_dark.png)

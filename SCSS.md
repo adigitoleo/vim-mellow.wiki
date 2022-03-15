@@ -10,7 +10,7 @@ $pink: #ff7477;
 $green: #4c6e25;
 $light-green: #84bf40;
 $beige: #a67458;
-$yellow: #f5bb89;
+$yellow: #f3ae72;
 $purple: #573e55;
 $gray: #8a7b85;
 $cordovan: #66292f;

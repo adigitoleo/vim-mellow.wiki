@@ -44,5 +44,3 @@ border.fg = 8
 selector_focused.reverse=true
 selector_chooser.bold=true
 ```
-
-**NOTE:** tcell uses w3c color names not X11/Linux color names, so magenta -> fuchsia, cyan -> aqua, green -> lime

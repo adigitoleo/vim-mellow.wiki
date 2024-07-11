@@ -1,6 +1,6 @@
 [aerc](https://git.sr.ht/~sircmpwn/aerc) is a TUI (terminal user interface) email client with SMTP/IMAP support.
 
-The interface is built using [tcell](https://github.com/gdamore/tcell) and colors are configured via [stylesets](https://man.archlinux.org/man/aerc-stylesets.7.en). You need to configure `styleset-dirs` in the main config file, and put the following in one of those folders, in a file named `mellow` (or whatever you like) and set `styleset-name` to match this in the config file).
+The interface is built using ~[tcell](https://github.com/gdamore/tcell)~ [vaxis](https://sr.ht/~rockorager/vaxis/) and colors are configured via [stylesets](https://man.archlinux.org/man/aerc-stylesets.7.en). You need to configure `styleset-dirs` in the main config file, and put the following in one of those folders, in a file named `mellow` (or whatever you like) and set `styleset-name` to match this in the config file).
 
 ```
 #
